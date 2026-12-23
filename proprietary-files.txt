@@ -1048,6 +1048,9 @@ vendor/etc/sensors/config/tmd3719.json
 vendor/etc/sensors/hals.conf
 vendor/etc/sensors/sns_reg_config
 
+# Sensors - UDALS model - from mayfly OS3.0.3.0.VLTCNXM
+vendor/lib64/hw/vendor.xiaomi.sensor.citsensorservice@2.0-impl.so:vendor/etc/sensors/udals-model.json|04c9a7527738fd4581734198909f0d86168a3ee5|a5fb4f6255c62973092e25afb4da4bf1a25b0627
+
 # Thermal engine
 vendor/etc/thermal-4k.conf
 vendor/etc/thermal-abnormal.conf
